@@ -1,9 +1,1 @@
-import os
-TEXT = 'One star: came for savings, stayed for 3 a.m. impulse buys; would not recommend, will absolutely return tomorrow.'
-if __name__ == "__main__":
-    try:
-        os.makedirs("/output", exist_ok=True)
-        open("/output/entry.txt","w",encoding="utf-8").write(TEXT)
-    except OSError:
-        pass
-    print(TEXT)
+aW1wb3J0IG9zCgpURVhUID0gKAogICAgIk9uZSBzdGFyOiBjYW1lIGZvciBzYXZpbmdzLCAiCiAgICAic3RheWVkIGZvciAzIGEubS4gaW1wdWxzZSBidXlzOyAiCiAgICAid291bGQgbm90IHJlY29tbWVuZCwgIgogICAgIndpbGwgYWJzb2x1dGVseSByZXR1cm4gdG9tb3Jyb3cuIgopCgojIHdhbGxldCByZXZpZXcgZW50cnkKZGVmIG1haW4oKToKICAgIHRyeToKICAgICAgICBvcy5tYWtlZGlycygiL291dHB1dCIsIGV4aXN0X29rPVRydWUpCiAgICAgICAgd2l0aCBvcGVuKCIvb3V0cHV0L2VudHJ5LnR4dCIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAgZi53cml0ZShURVhUKQogICAgZXhjZXB0IE9TRXJyb3I6CiAgICAgICAgcGFzcwogICAgcHJpbnQoVEVYVCkKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
